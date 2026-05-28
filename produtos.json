@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nome": "Notebook",
+        "quantidade": 20,
+        "preco": 2000,
+        "disponivel": true
+    },
+    {
+        "id": 2,
+        "nome": "Mouse",
+        "quantidade": 50,
+        "preco": 50,
+        "disponivel": true
+    },
+    {
+        "id": 3,
+        "nome": "Teclado",
+        "quantidade": 40,
+        "preco": 100,
+        "disponivel": true
+    }
+]
