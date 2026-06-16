@@ -1,6 +1,6 @@
 FROM php:alpine
 
-RUN apk update -y && apk upgrade -y
+RUN apk update && apk upgrade
 
 WORKDIR /app
 
